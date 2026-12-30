@@ -266,7 +266,7 @@ export class LevelValidator {
           c.commit.message.toLowerCase().includes(needle.toLowerCase()),
         );
         if (!found) {
-          return { validator, passed: false, message: `No commit message contains '${needle}'` };
+          return { validator, passed: false, message: `At least one commit message must contain '${needle}'` };
         }
       }
 
